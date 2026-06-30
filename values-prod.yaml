@@ -1,4 +1,4 @@
 deployment:
-  imageURL: 805778285734.dkr.ecr.us-east-1.amazonaws.com/expense/backend
-  imageVersion: 1.0.0
+  imageURL: 805778285734.dkr.ecr.us-east-1.amazonaws.com/expense/prod/backend
+  imageVersion: 1.2.2
   replicas: 2
