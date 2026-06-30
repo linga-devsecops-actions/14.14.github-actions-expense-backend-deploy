@@ -25,7 +25,8 @@ spec:
     spec:
        containers:
        - name: mysql
-         image: lingadevops/backend:{{ .Values.deployment.imageVersion }} # Please use your own image here. lingadevops/mysql:v1.0 
+         #image: lingadevops/backend:{{ .Values.deployment.imageVersion }} # Please use your own image here. lingadevops/mysql:v1.0 
+         image: "{{ .Values.deployment.imageURL}}:{{ .Values.deployment.imageVersion }}"
          envFrom:
          - configMapRef:
              name: backend   
